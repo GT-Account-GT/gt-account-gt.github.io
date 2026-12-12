@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartão de Visita - Gabriel Thomaz</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            scroll-behavior: smooth;
+        }
+        .navbar {
+            background-color: rgba(15, 23, 42, 0.95);
+            border-bottom: 1px solid #1e293b;
+        }
+        .hero-card {
+            background: linear-gradient(145deg, #1e293b, #0f172a);
+            border: 1px solid #334155;
+            border-radius: 1rem;
+        }
+        .profile-img {
+            width: 170px;
+            height: 170px;
+            object-fit: cover;
+            border: 4px solid #38bdf8;
+        }
+        .section-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 0.85rem;
+            transition: transform 0.2s ease;
+        }
+        .section-card:hover {
+            transform: translateY(-3px);
+        }
+        .accent-text {
+            color: #38bdf8;
+        }
+        .form-control {
+            background-color: #0f172a;
+            border-color: #334155;
+            color: #f8fafc;
+        }
+        .form-control:focus {
+            background-color: #0f172a;
+            border-color: #38bdf8;
+            color: #f8fafc;
+            box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.25);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegação -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold accent-text" href="#">GT.dev</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#apresentacao">Apresentação</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#trabalho">Trabalho e Sonhos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hobbies">Gostos e Hobbies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-5" style="max-width: 900px;">
+
+        <!-- Cartão Principal / Apresentação -->
+        <section id="apresentacao" class="hero-card p-4 p-md-5 mb-4 shadow">
+            <div class="row align-items-center g-4">
+                <div class="col-md-4 text-center">
+                    <img src="IMG_20260612_150109.jpg" alt="Foto de perfil de Gabriel Thomaz" class="rounded-circle profile-img shadow">
+                </div>
+                <div class="col-md-8 text-center text-md-start">
+                    <span class="badge bg-info text-dark mb-2">UTFPR • Tecnologia & Finanças</span>
+                    <h1 class="h2 fw-bold text-white mb-1">Gabriel Thomaz da Silva Ferreira</h1>
+                    <p class="accent-text fw-medium mb-3">Estudante de Sistemas &amp; Desenvolvedor em Formação</p>
+                    <p class="text-light opacity-75 mb-4">
+                        Olá! Tudo bem? Seja bem-vindo ao meu site pessoal. Sou um universitário estudante de sistemas na UTFPR, trabalho na área de produtos financeiros da Renner e venho de Florianópolis/SC, estou aqui há um pouco mais de 1 ano.
+                    </p>
+                    <!-- Redes Sociais integradas ao Cartão de Visita -->
+                    <div id="social" class="d-flex flex-wrap gap-2 justify-content-center justify-content-md-start">
+                        <a href="https://github.com/GT-Account-GT" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm px-3">
+                            <i class="bi bi-github me-1"></i> GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/gabriel-thomaz-da-silva-ferreira-189a351a3" target="_blank" rel="noopener" class="btn btn-info btn-sm px-3 fw-semibold">
+                            <i class="bi bi-linkedin me-1"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="row g-4 mb-4">
+            <!-- Trabalho e Objetivos -->
+            <div class="col-md-6">
+                <section id="trabalho" class="section-card p-4 h-100 shadow-sm">
+                    <h2 class="h4 fw-bold text-white mb-3">
+                        <i class="bi bi-briefcase accent-text me-2"></i>Trabalho e Objetivos
+                    </h2>
+                    <div class="alert alert-dark border-info py-2 px-3 mb-3">
+                        <small class="text-info fw-semibold">Meta de vida:</small>
+                        <p class="mb-0 small text-white">Virar o lobo de Wall Street do TI.</p>
+                    </div>
+                    <h3 class="h6 text-uppercase text-secondary fw-bold mb-2">Principais Objetivos:</h3>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2 d-flex align-items-start">
+                            <i class="bi bi-check-circle-fill accent-text me-2 mt-1"></i>
+                            <span>Conseguir uma grande oportunidade no mercado de tecnologia ou no mercado financeiro.</span>
+                        </li>
+                        <li class="mb-2 d-flex align-items-start">
+                            <i class="bi bi-check-circle-fill accent-text me-2 mt-1"></i>
+                            <span>Desenvolver boa comunicação para o ambiente de trabalho.</span>
+                        </li>
+                        <li class="d-flex align-items-start">
+                            <i class="bi bi-check-circle-fill accent-text me-2 mt-1"></i>
+                            <span>Desenvolver projetos de impacto positivo.</span>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- Gostos e Hobbies -->
+            <div class="col-md-6">
+                <section id="hobbies" class="section-card p-4 h-100 shadow-sm">
+                    <h2 class="h4 fw-bold text-white mb-3">
+                        <i class="bi bi-controller accent-text me-2"></i>Gostos e Hobbies
+                    </h2>
+                    <p class="small text-secondary mb-3">No meu tempo livre, gosto de jogar, sair com os amigos e ver séries:</p>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-3">
+                            <strong class="text-white d-block"><i class="bi bi-joystick accent-text me-1"></i> Jogos:</strong>
+                            <span class="small text-light opacity-75">Jogar jogos em um geral, pode ser a prática de esportes físicos ou jogos online de tiro e jogos de história.</span>
+                        </li>
+                        <li class="mb-3">
+                            <strong class="text-white d-block"><i class="bi bi-people accent-text me-1"></i> Sair com os amigos:</strong>
+                            <span class="small text-light opacity-75">Ir ao cinema, sair para comer algo fora, jogar futebol, dar uma volta, etc.</span>
+                        </li>
+                        <li>
+                            <strong class="text-white d-block"><i class="bi bi-film accent-text me-1"></i> Ver séries:</strong>
+                            <span class="small text-light opacity-75">Assistir a séries ou filmes de guerra, suspense, terror, ação, super-heróis e até de ficção científica.</span>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+
+        <!-- Formulário de Contato -->
+        <section id="contato" class="section-card p-4 p-md-5 shadow-sm">
+            <h2 class="h4 fw-bold text-white mb-3">
+                <i class="bi bi-envelope accent-text me-2"></i>Entre em Contato
+            </h2>
+            <form action="#" method="post">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label for="nome" class="form-label">Nome</label>
+                        <input type="text" id="nome" name="nome" class="form-control" placeholder="Seu nome" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="email" class="form-label">E-mail</label>
+                        <input type="email" id="email" name="email" class="form-control" placeholder="seuemail@exemplo.com" required>
+                    </div>
+                    <div class="col-12">
+                        <label for="mensagem" class="form-label">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" class="form-control" placeholder="Escreva sua mensagem..." required></textarea>
+                    </div>
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-info fw-semibold px-4">
+                            <i class="bi bi-send me-1"></i> Enviar Mensagem
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-4 border-top border-secondary border-opacity-25 text-secondary small">
+        <p class="mb-0">&copy; 2026 Gabriel Thomaz da Silva Ferreira - Trabalho 3 (T3) | TSIN31B - FRONT1</p>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
